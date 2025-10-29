@@ -1,0 +1,14 @@
+﻿@model ApiConIa.Models.TraduccionResponse
+
+<h2>Traductor con LibreTranslate</h2>
+
+<form method="get" action="/Traduccion/Index">
+    <input type="text" name="texto" placeholder="Texto a traducir" style="width:300px;" />
+    <input type="submit" value="Traducir" />
+</form>
+
+@if (Model != null)
+{
+    <h3>Resultado:</h3>
+    <p>@Model.translatedText</p>
+}
